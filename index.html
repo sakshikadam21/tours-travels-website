@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Responsive Tours and Travels</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav_header">
+            <div class="nav_logo">
+                <a href="#">NextToor <span>Journeys</span></a>
+            </div>
+            <div class="nav_menu_btn" id="menu-btn">
+                <i class="ri-menu-3-line"></i>
+            </div>
+        </div>
+        <ul class="nav_links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#package">Package</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+        <div class="nav_btns">
+            <button class="btn">Register</button>
+        </div>
+
+    </nav>
+    <header class="section_container header_container" id="home">
+        <div class="header_content">
+            <h1><span>Let's</span> create Memorable Journey</h1>
+            <P class="section_description">
+                Embark on an unforgettable adventure with us! Travel is more than a destination—it’s about creating
+                lasting experiences and memories. Discover the journey filled with breathtaking landscapes, exciting
+                explorations and cultural discoveries!!
+            </P>
+            <form action="/">
+                <div class="input_group">
+                    <label for="location">Location</label>
+                    <input type="text" name="location" placeholder="Lakshadweep">
+                </div>
+                <div class="input_group">
+                    <label for="date">Date</label>
+                    <input type="text" name="date" placeholder="21 May, Wed">
+                </div>
+                <div class="input_group">
+                    <label for="price">price</label>
+                    <input type="text" name="price" placeholder="Rs.42,000">
+                </div>
+                <button class="btn">
+                    <i class="ri-search-line"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="header_image">
+            <img src="assets/header1.jpeg" alt="header" />
+            <img src="assets/header2.jpeg" alt="header" />
+            <img src="assets/header3.jpeg" alt="header" />
+            <img src="assets/bg.jpeg" alt="bg" />
+        </div>
+    </header>
+    <section class="section_container choose_container" id="about">
+        <div class="choose_image">
+            <img src="assets/choose2.jpeg" alt="choose">
+        </div>
+        <div class="choose_content">
+            <p class="section_subheader">Why Choose Us?</p>
+            <h2 class="section_header">Plan Your Trip <span>With Us</span></h2>
+            <ul class="choose_list">
+                <li>
+                    <span><i class="ri-verified-badge-fill"></i></span>
+                    <div>
+                        <h4>Best Price Guarantee</h4>
+                        <p>We ensure you get the most competitive rates for your plans, making your dream destinations
+                            affordable.
+                        </p>
+                    </div>
+                </li>
+
+                <li>
+                    <span><i class="ri-calendar-fill"></i></span>
+                    <div>
+                        <h4>Booking Options</h4>
+                        <p>Experience the ease of flexible booking options tailored your schedule and preferences</p>
+                    </div>
+                </li>
+
+                <li>
+                    <span><i class="ri-road-map-fill"></i></span>
+                    <div>
+                        <h4>Revising Track Map</h4>
+                        <p>Navigate your adventure with our personalized track maps designed for seamless and enjoyable
+                            travel experiences.</p>
+                    </div>
+                </li>
+
+
+            </ul>
+            </p>
+        </div>
+    </section>
+
+
+
+    <section class="section_container popular_container" id="package">
+        <img src="assets/bg.jpeg" alt="bg" class="popular_bg" />
+        <p class="section_subheader">Famous destinations</p>
+        <h2 class="section_header">Our Popular<span> Destinations</span></h2>
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/lakshadweep.jpeg" alt="lakshadweep" />
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span> <i class="ri-star-fill"></i></span>
+                                4.4(94)🛶🌴
+                            </div>
+                            <h4>Lakshadweep</h4>
+                            <p><span>Rs.38,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 4 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/Assam.jpeg" alt="Assam">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🐘☕
+                            </div>
+                            <h4>Assam</h4>
+                            <p><span>Rs.20,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 4 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/kashmir.jpeg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.7(198)🏔️🧣
+                            </div>
+                            <h4>Kashmir </h4>
+                            <p><span>Rs.35,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 6 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/maharashtra.jpg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.9(255)🗡️🚩
+                            </div>
+                            <h4>Maharashtra</h4>
+                            <p><span>Rs.25,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 7 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/rajjsthan.jpg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🐫🏰
+                            </div>
+                            <h4>Rajsthan</h4>
+                            <p><span>Rs.22,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 5 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/Odisha.jpeg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🛕🌅
+                            </div>
+                            <h4>Odisha </h4>
+                            <p><span>Rs.18,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 4 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/punjab.jpg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🛕🌾
+                            </div>
+                            <h4>Punjab</h4>
+                            <p><span>Rs.16,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 3 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/up.jpg" alt="lakshadweep">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🪔🕉️
+                            </div>
+                            <h4>Uttar Pradesh</h4>
+                            <p><span>Rs.18,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 4 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/kanyakumari.jpeg" alt="Kanyakumari">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.6(75)🌊🕯️
+                            </div>
+                            <h4>Kanyakumari </h4>
+                            <p><span>Rs.35,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 6 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="swiper-slide">
+                    <div class="popular_card">
+                        <img src="assets/karnataka.jpg" alt="Karnataka">
+                        <div class="popular_content">
+                            <div class="popular_rating">
+                                <span><i class="ri-star-fill"></i></span>
+
+                                4.5(55)🕌🟤
+                            </div>
+                            <h4>Karnataka </h4>
+                            <p><span>Rs.22,000/-</span> Per Person</p>
+                            <div class="popular_card_footer">
+                                <div>
+                                    <span><i class="ri-time-line"></i> 3 Day's</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-group-3-fill"></i> 10+</span>
+                                </div>
+
+                                <div>
+                                    <span><i class="ri-map-pin-2-fill"></i> India</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+
+
+
+    </section>
+
+    <section class="section_container explore_container">
+        <div class="explore_image">
+            <img src="assets/explore.jpeg" alt="">
+        </div>
+        <div class="explore_content">
+            <p class="section_subheader">
+                Explore With Us
+            </p>
+            <h2 class="section_header">
+                Choose Dream Destinations For <span>Explore World</span>
+            </h2>
+            <p class="section_description">
+                Discover a world of wondors! Select from our curated list of dreamm destinations and start your journey
+                to explore breathtaking landscapes,vibrant cultures and unforgettable experiences
+            </p>
+            <div class="explore_btn">
+                <button class="btn">About US</button>
+            </div>
+            <div class="explore_grid">
+                <div>
+                    <h4>14</h4>
+                    <p>Years <br />Experience</p>
+                </div>
+
+                <div>
+                    <h4>74+</h4>
+                    <p>Destinations <br />Celebrations</p>
+                </div>
+                <div>
+                    <h4>520+</h4>
+                    <p>Happy <br />Customers</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section_container client_container">
+        <img src="assets/bg.jpeg" alt="bg" class="client_bg">
+        <p class="section_subheader">What our Client Say's ?</p>
+        <h2 class="section_header">Client <span>Testimonials</span></h2>
+        <div class="client_card active">
+            <img src="assets/emma.jpeg" alt="client">
+
+            <div class="client_content">
+                <h4>Emma Johnson</h4>
+                <h5>Travel Blogger</h5>
+                <p>This travel platform turned my bucket list dreams into reality! The booking process was
+                    seamless, and
+                    their team provided exact guidance on must-visit spots. Every step felt effortless and I
+                    can't wait
+                    to plan my next adventure with them.Highly recommended !</p>
+            </div>
+        </div>
+
+
+
+
+        
+
+
+
+        <div class="client_card">
+            <img src="assets/sophia.jpeg" alt="client">
+            <div class="client_content">
+                <h4>Sameera Sharma</h4>
+                <h5>Software Engineer</h5>
+                <p>Travelling with this service was a delight! The flexible booking options gave me the freedom
+                    to plan at my own pace also the detailed itineraries ensured I didn't miss anything
+                    important. I felt like they genuinely cared about creating the perfect travel experience for
+                    me. Absolutely wondorful!!</p>
+            </div>
+        </div>
+
+
+
+        <div class="client_card">
+            <img src="assets/professoenew.jpg" alt="client">
+            <div class="client_content">
+                <h4>Venkatesh Ayyar</h4>
+                <h5>University Professor</h5>
+                <p>As a professor with a hectic schedule, planning a vacation can be overwhelming. This platform
+                    made it incredibly simple! From flexible booking options to well-organized itineraries,
+                    every detail was tailored to my preferences. They even recommended cultural and historical
+                    spots that aligned with my interests. It was a seamless and enriching experience</p>
+            </div>
+        </div>
+
+
+        <div class="client_card">
+            <img src="assets/photographer.jpeg" alt="client">
+            <div class="client_content">
+                <h4>Michael Roberts</h4>
+                <h5>Photographer</h5>
+                <p>As a Photographer, finding picturesque locations is key and this platform exceeded my
+                    expectations. They not only made booking easy but also helped me discover some incredible
+                    hiiden gems. Their attention to detail made my journey unforgettable and hassle-free!</p>
+            </div>
+        </div>
+
+
+        <div class="client_btns">
+            <button class="btn" id="prev">
+                <i class="ri-arrow-left-line"></i>
+            </button>
+            <button class="btn" id="next">
+                <i class="ri-arrow-right-line"></i>
+            </button>
+        </div>
+
+
+    </section>
+
+
+    <section class="section_container subscribe_container id=contact">
+        <h2 class="section_header">
+            Subscribe To Get the Latest News <span>About Us</span>
+        </h2>
+
+        <p class="section_description">
+            Be the first to know about our travel deals, exclusive offers, and destination tips. Subscribe now and make
+            sure you never miss a thing! Let us inspire you to turn your travel dreams into unforgettable adventures.
+        </p>
+        <form action="/">
+            <input type="text" placeholder="Your Email">
+            <button class="btn">Subscribe</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <div class="section_container footer_container">
+            <div class="footer_col">
+                <div class="footer_logo">
+                    <a href="#">NextToor Journeys</a>
+                </div>
+                <P>Travel made easy!Stay connected via our social media,explore quick links to important resources and
+                    rely on our 24/7 support for a hassle-free planning experience.
+
+                </P>
+                <ul class="footer_socials">
+                    <li>
+                        <a href=""><i class="ri-facebook-line"></i></a>
+                    </li>
+
+                    <li>
+                        <a href=""><i class="ri-twitter-fill"></i></a>
+                    </li>
+
+                    <li>
+                        <a href=""><i class="ri-instagram-line"></i></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer_col">
+                <h4>Services</h4>
+                <ul class="footer_links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy</a></li>
+                </ul>
+            </div>
+            <div class="footer_col">
+                <h4>Instagram</h4>
+                <div class="footer_col_flex">
+                    <img src="assets/girlboyhotel.jpeg" alt="instagram">
+                    <img src="assets/girlriver.jpeg" alt="instagram">
+                    <img src="assets/girlboyriver.jpeg" alt="instagram">
+                    <img src="assets/iceman.jpeg" alt="instagram">
+                    <img src="assets/girlswim.jpeg" alt="instagram">
+                    <img src="assets/girlboymountain.jpeg" alt="instagram">
+
+                </div>
+            </div>
+            <div class="footer_col">
+                <h4>Contact</h4>
+                <ul class="footer_links">
+                    <li>
+                        <a href="#"> 
+                            <span><i class="ri-phone-fill"></i></span>+91 9021002153
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"> 
+                            <span><i class="ri-map-pin-fill"></i></span>Mumbai, Maharashtra
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"> 
+                            <span><i class="ri-mail-fill"></i></span>nexttoorjourneysinfo@gmail.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_bar">
+            Copyright &copy; 2025 Responsive Toors and Travels Comapany Website. All rights reserved.(Kadam.S.S)
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
